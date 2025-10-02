@@ -1,0 +1,124 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>caps</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <!--font awesome icon -->
+  <script src="https://kit.fontawesome.com/f598ff6e70.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <a href="index.html"><h1>Luxe By Halal</h1></a>
+    <h2>caps</h2>
+  </header>
+  <section class="shero">
+    <div class="shero-image">
+      <div class="slideshow-container">
+
+    <div class="slide fade">
+      <img src="images/luxury-arab.jpg" alt="Slide 1">
+    </div>
+
+    <div class="slide fade">
+      <img src="images/y&b.jpg" alt="Slide 2">
+    </div>
+
+    <div class="slide fade">
+      <img src="images/r&b.jpg" alt="Slide 3">
+    </div>
+
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+  </div>
+
+    </div>
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+    <div class="shero-text">
+      <center><h1>Caps</h1></center>
+      <p>luxury & fashion</p>
+  </div>
+  </section>
+
+
+  <main class="container">
+    <aside class="filters">
+      <h3>Filters</h3>
+      <hr>
+
+      <label>Color</label>
+      <div class="color-options">
+        <span class="color beige"></span>
+        <span class="color maroon"></span>
+        <span class="color black"></span>
+      </div>
+
+    </aside>
+
+    <section class="products">
+      <h2>Filters</h2>
+      <div class="product-grid">
+        <!-- Repeating card -->
+        <div class="card">
+          <img src="images/cap.jpg" alt="luxury Arab" />
+          <h4>luxury Arab</h4>
+          <p>70,000</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="card">
+          <img src="images/r&b.jpg" alt="halal luxury" />
+          <h4>halal luxury</h4>
+          <p>65,000</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- Add more cards here -->
+      </div>
+      <button class="load-more">Load More Products</button>
+    </section>
+  </main>
+
+<section class="why">
+  <div class="quality">
+    <p>why our caps?</p>
+    <center>
+    <table>
+      <tr>
+        <td style="padding: 90px;"><img src="images/cotten.png" alt=""></td>
+        <td style="padding: 90px;"><img src="images/unisex.png" alt=""></td>
+        <td style="padding: 90px;"><img src="images/good.png" alt=""></td>
+      </tr>
+      <tr>
+        <td>our caps are made from top-quality materials</td>
+        <td>uni</td>
+        <td></td>
+      </tr>
+    </table>
+    </center>
+    <!--coment
+    <div class="move">
+      <ul>
+        <i class="fa-solid fa-ranking-star fa-fade fa-2xl" style="color: #511f21;"></i>
+      </ul>
+      <h1>Unique</h1>
+      <p class="p">our caps are customized brought to you by the brand making it one of its kind</p>
+    </div>
+    -->
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Arabian Shop. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
